@@ -1,5 +1,256 @@
 {
-  "drug": [],
-  "drunk": [],
-  "elderly": []
+  "drug": [
+    {
+      "新聞標題": "影／林口連續3次肇事逃逸 中年男沒醉沒毒駕卻瘋狂襲警 - UDN",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BZjVVMVVHYndzci1ld2JIYjFfTDBUdlJ1clp4VU84RXk2WXN2b04yY1dxVTBaR3VoY3QweFRnOGtSdmR4ekxwUjZ1bEdVM0tG0gFWQVVfeXFMTVVxVDFiVUZsQlNiYmEyTlh2TlVhTWFxckVEUm5HT2daUDEzNUJKdm5semNwbkFZSDJYZDJWLUNpdF9DNmpOSF9qOVhaLTJCUTBpSnp2VWc?oc=5",
+      "發生時間": "2026-12-18",
+      "發生地點": "新北市板橋區",
+      "緯度": 25.026234,
+      "經度": 121.4799956
+    },
+    {
+      "新聞標題": "台中北屯連環車禍！肇事駕駛「搖搖晃晃」棄車逃 疑毒駕或酒駕 - TVBS新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9taThPOUdnU1Jhc3hRYWYySm1fQkdtVWNzcDJfR0g3UU40QlI2cTRPbFV2OFlxUzQ0YWx1LUlFRE51TDhWNFNSVjZscGVheDA?oc=5",
+      "發生時間": "2026-12-19",
+      "發生地點": "台中市北屯區",
+      "緯度": 24.1617238,
+      "經度": 120.6468417
+    },
+    {
+      "新聞標題": "砰！女待轉追撞前車 「走不穩」遭抓包毒駕 - 東森新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3BkMTRiNHRUSF9oaG1yZENZY3FTNlltaXJTMHNJT1gxYlNBU0QxNjc0U3RLemNQSzNhNVh4TjFkSHZkajM5aUs3aU50T2ZJX09PVVpB?oc=5",
+      "發生時間": "2026-12-20",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    },
+    {
+      "新聞標題": "頭城疑毒駕追撞快篩陽性 包藏喪屍煙彈遭警逮捕送辦 - Yahoo新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQRlRLNlkxOThUbGtFOU5kRXZ6T2xSaXZuV08xOUVkN19CanBST2pCWHRla3RQUWxQbDFOYUZWX1pidGFaMG9KTmxwN21ZVTZOVElCS3YyNWZ2MDlJQzVVS3JrNTBJUXJHWTh2U00zdmhvVDZZUjczOWNZT3NSUkw4UWduVlpQbmxXN2FPXzZ1blJSNnltNC1tTnZrTFBHNXk3Y2hGNWtCelZiY25sUEZPVWpBZlNUWmxTYzQtckpGVGFyZEltNlJ4bWNxc25JTExWQVhhRjMtMFZ2UzRFakp5MlZ3NDZScW5LSW9lT0czLVdTY0w1UlpINTlIa3JiZGtMSmVjMmFkdXo4eHFtWk56aUp2czg4OE04TGNDcF9aQ2ZNbmJyajRxWXU5QTNaZUhqai1RRHFaVDQzN1hnTXdWd3hSRWV4bzNnQmMyTXFTeFRwZ1gzZ3lWbzNMcEg1UmRZempXTTNzeW0?oc=5",
+      "發生時間": "2026-12-20",
+      "發生地點": "彰化市",
+      "緯度": 24.0807667,
+      "經度": 120.5423
+    },
+    {
+      "新聞標題": "慘！美空軍2中尉遭撞死 肇事者疑涉酒駕或毒駕 - 自由時報",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40eElPQ1A2S1liaEQ3M2FZcUY2TEZTNEw5M25YS3hoR0lTNkdXRHRMeHNrcUY5RVZlY29EQ3NZNGdkc2JkUmMxZ25RTC1FWkt4Z3p1MFI3NXlTMlR1YzhBTHktUE1VUdIBa0FVX3lxTFBQWlRkczgzQUp6R3BYQ015bHZIUVhHZkZheW1CWDkybkdMdW5EUTFJWU1jX0p0Tl9JZ1lwSjhFR0dvZWJRWE8tdE5qWEU0c2V6cUtXRldVeWFlNmZEbVYzUlZUaTRYU1V3TjVJ?oc=5",
+      "發生時間": "2026-12-22",
+      "發生地點": "新北市板橋區",
+      "緯度": 25.026234,
+      "經度": 121.4799956
+    },
+    {
+      "新聞標題": "永和毒駕連撞3騎士！網驚認疑「5月基隆市府撞車男」同車再犯 怒問：為何還能開？ - 基隆海嗨",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WOHE3dVNtN2QybmtRNTlQM0wyUlktWFRlRUxYX1FmX0o0cUtjWVFDRzRLN052NGJTMVJXdWtyMi1BeUhadG5Z?oc=5",
+      "發生時間": "2026-12-02",
+      "發生地點": "基隆市",
+      "緯度": 25.1474577,
+      "經度": 121.7723061
+    },
+    {
+      "新聞標題": "砂石車毒駕撞8車！ 台一線內埔路車禍肇事駕駛警方逮捕建請羈押 - 記者爆料網",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTYWNTMXZuSkFPaE5OWVBKRVlwNTNSZzAzaDJsbDdsdEhhQVRYVXM4ZS1OVDhHTlo3YjFRSGEtelg2N3gxMHhhLWpzd3hkZw?oc=5",
+      "發生時間": "2026-12-01",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    },
+    {
+      "新聞標題": "高雄大寮連2天2場車禍奪2命 老翁遭疑毒駕男子開車撞死 - UDN",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NeHo2QkNyZ0E5MnVLYkNqZDlfOUt3eWFvNUZmWnByV3VlTjFrbGFnbmt6eW02UDVxYkZmd2t2eGtlcUZVd0pPWExIMVNJaGF50gFWQVVfeXFMTzk2UnFmNXZ1VnQ4RGR6RTcxSVhCQWh5cUdydHVNeTEwUkZWTDVuemIyUE95RUFrdVQ3ZzVSaXhjZjhmMFB1d1VEeXp2QXZOS01NTXNBX3c?oc=5",
+      "發生時間": "2026-12-15",
+      "發生地點": "彰化市",
+      "緯度": 24.0807667,
+      "經度": 120.5423
+    },
+    {
+      "新聞標題": "快訊／新北重大車禍！ - 東森新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TODFRSlBMY0VXcGVjWlJmS24tb0JwREVBRDcxSEhzNVZoVVYyMTd6THQ5Zk9SdzluY0tac3hBVmhKOG9adjBRb2ZGOFV2TVJTYkF4OUlB?oc=5",
+      "發生時間": "2026-12-01",
+      "發生地點": "新北市板橋區",
+      "緯度": 25.026234,
+      "經度": 121.4799956
+    },
+    {
+      "新聞標題": "砂石車毒駕一路撞8車 屏東今年已查獲846件毒駕案 - 經濟日報",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRXNOYjFKbE5WTEhfWU1tOXhWOE52R09pck1Cb1FhcUtPbUU3bzY4QnA4T2xvdjd5Ym5kTkVKMHZ2T2lVaU04TlkzRVBuQ3NjVGJtZ2ctbFBjd9IBX0FVX3lxTE4tUWUwNU9qdHlKWkQ0eDJxN00xSnMxcnotaVgwMWc4cVBuTUJvUF9DM09PQ3l2Ri00dmlhd3lLTm9Fd3l3OTNTUldYaFZ5VkliMTI0Z1VGRTFvaXVTU3JR?oc=5",
+      "發生時間": "2026-12-01",
+      "發生地點": "屏東市",
+      "緯度": 22.6628053,
+      "經度": 120.4915932
+    },
+    {
+      "新聞標題": "影／毒駕撞傷2行人肇逃還回來看熱鬧　桃警車內搜出喪屍煙彈 - UDN",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yQ0xZd0tQd1FfTDdhZmg2R215V2RQWVd2UTU3bzVDOTBGMVl0VUlNM0tQUGFGYTAyQzk1b0Fac3JZWFNmcVZJd0xDSEJLbl950gFWQVVfeXFMT0dXTW9CLUdmRHNhNDd1ZXZETzdYWU8tMUhGbGdVSU5FcFNzcnVoaHVoS2pwdXJQX3lYaTV0dm82MXZKMF9pSGNYX3dHRGRWcUdiQ2dFcXc?oc=5",
+      "發生時間": "2026-11-26",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    },
+    {
+      "新聞標題": "毒駕飆速奪命！ 國民法官庭重判「最高刑度」10年 - 華視新聞網",
+      "新聞網址": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YUXREc2x4VzN6UlBoVWtNVUJxMlBoX05EU0ZTN0Y4TWxDM1FUYUZ0bURQdHUzdjRFUTJrWnMwdmZCRDR4OFFxUGwzbDNVa1RZYW5KbGpIWlRQcDJhZXRHSUhOUlpCOVdqN0djV1p4emM?oc=5",
+      "發生時間": "2026-12-05",
+      "發生地點": "彰化市",
+      "緯度": 24.0807667,
+      "經度": 120.5423
+    },
+    {
+      "新聞標題": "高雄嚴重事故！機車「燒碳化」淪廢鐵、18歲騎士骨折…抓包駕駛涉毒駕 - 三立新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12YnVrTlgxR2hQWFN0b2ZIWDZRaDZCY3RLRnp6MVpIV1ZOTDVSQnhaT21LR2pjS21wRFhOdDBfVlFvZEljTzNyNNIBTEFVX3lxTE5mekRRTHZyYUxoemtHS3VMVUt4MGN5bzZNUzc2RWU3Mlc4VjI5REJuZlBOWm9ocHdzZlhLbXVENkJUdi12TTVlR3g4V24?oc=5",
+      "發生時間": "2026-12-06",
+      "發生地點": "新北市板橋區",
+      "緯度": 25.026234,
+      "經度": 121.4799956
+    },
+    {
+      "新聞標題": "台一線毒駕連環撞！砂石車沒減速毀8車 肇事男驗出喪屍煙毒 - TVBS新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9odUpldE1VRldBd3R6UkJuTkhaQ0ZfbzZ6OWYwNkNKYWlQS2tnSmtOMHhUODhZd2cxcHg1ZUtlNmV2LUliOVNsS0dkZVFRQlE?oc=5",
+      "發生時間": "2026-12-01",
+      "發生地點": "台中市西屯區",
+      "緯度": 24.1813282,
+      "經度": 120.6534628
+    },
+    {
+      "新聞標題": "卡城車禍2死 男子遭指控酒駕/毒駕致死 - 大紀元",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GX1Z0aGphcE8zRjRsVDh5WnI4T1FWckk2NGxfdXB0UmpqcWJMSVJLM1N6Y2ZJNURhaWtCRTN0Rm5wRHZoRm5WZURlb0JhQnB6RGRSd1VnZldrZGp3Ukt2OGRB0gFnQVVfeXFMT0Z1YXJ3STlDREt5WHVfaFVUVUptRDI0bzhiRnBvMGlJNkhkT19pSXJUTU1raGpOeTU2cTR3SGl6QjlMaDFqRnVVcXlka1dsTlc2a2lmZjlpdXFvWjJ3ZnBIbGd1UEFwYw?oc=5",
+      "發生時間": "2026-12-14",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    }
+  ],
+  "drunk": [
+    {
+      "新聞標題": "彰化3車連撞釀2人傷！ 警：無酒駕、非尬車 疑超車不慎釀禍 - 壹電視",
+      "新聞網址": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Q1ZCNG1pUGpsb1p5enc0UGhUZnJXdzRZam9aeENtXzVjd3FfQllmUFpRcFJ5Y3ZxdGFZX2txdkNVZ2lZcDV3Y1Y4T3B4UEdRT0w4bXFtRnQ2OFZISXdfMmktVDhxMFFkS2oyVmMyNFJYYjloa0FpNDVQYzNlZkE?oc=5",
+      "發生時間": "2026-12-22",
+      "發生地點": "彰化市",
+      "緯度": 24.0807667,
+      "經度": 120.5423
+    },
+    {
+      "新聞標題": "桃園男一早酒駕釀禍！2騎士無辜遭撞 再衝店家撞爛車頭 - TVBS新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyQTl6d2VUaEQ5VXFxNlU3d3ZfOXczT2p5cnFRWXRvd2xSM1dWUW00anVUZzdFdDQ3MDB6NmJGUEh1M0s2TEo4R1dyZnNnX00?oc=5",
+      "發生時間": "2026-12-19",
+      "發生地點": "桃園市桃園區",
+      "緯度": 24.993923,
+      "經度": 121.30168
+    },
+    {
+      "新聞標題": "台中嚴重酒駕車禍！逆向撞死超商女店員還拖行 酒測值高達0.95 - UDN",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2X2gzRElLa0dyNUFzOVdYVVNsVFVLN0Vub3JlUWYzMTZWbk9neVNKN2t1cHRYM1NZQlM1Y2VneFVLV0RUSGZiZDlsblM3MWZv0gFWQVVfeXFMTTBZUFBaNHdrU0g2NHM5SmZVMnJicG85Z0JPazc3N0ktR2RXcl9fV3JfYWE3X0loZk1qWnRod3hkeE1qWElGOThSa29OOFl2Q3doSUowVHc?oc=5",
+      "發生時間": "2026-12-05",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    },
+    {
+      "新聞標題": "以為火燒車! 酒駕開車原地燒胎竄白煙 酒測值飆\"1.21\" - 民視新聞網",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHc0hIcVdFZFlyS19MTjM2cTdyNFNtVmVhOV9SSFZ2TkZXb0w1TlN1SnRRUmlQRHJNbzNOaDhBNmotNlJWNnZQbTQxc2t3cWtCakFsYkpCWS10LWkxaFBTSg?oc=5",
+      "發生時間": "2026-12-21",
+      "發生地點": "彰化市",
+      "緯度": 24.0807667,
+      "經度": 120.5423
+    },
+    {
+      "新聞標題": "台中北屯連環車禍！肇事駕駛「搖搖晃晃」棄車逃 疑毒駕或酒駕 | TVBS - LINE TODAY",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iV0IwOWczVjJsN3FTOHhXMGVsSlV1a3NiZ25ld2RCUEgzdVFjY1Y2SnR4Y0tvNGNkWVBZRkpJMnJVVE5kWWVXLW94RE1CY1BTb2NoRS1n?oc=5",
+      "發生時間": "2026-12-19",
+      "發生地點": "台中市北屯區",
+      "緯度": 24.1617238,
+      "經度": 120.6468417
+    },
+    {
+      "新聞標題": "國中教官載妻出遊被撞死！女兒淚崩發文求重判…酒駕男竟「無保獲釋」 - Yahoo新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQbHA5ZG50U3hQMWphTEhIX2FvVXNXTTdzdUNWVlNLb1lLUWNOYzR2RUxjdGFjVXp0WUVDZ1A2UTlqbGxteEEzVnVxR3Q3S2wwTGdGTEpJZlJfaUtTckpEVkh3cWN3aHpyRnVjSzlNV1d6WnJoTU9xd1AtRlA2S0tXTklYc2I4ZUdjZ1N6XzNOUUR3M3Z6X296aTI5NzNzdnZVd0ZYLWpUTVdrSndJUWw0MEtQWkF5TV9FWUppeTdMOWZwdmxtM2FCRzZKN3Z1YTVHdHcyRm1CZTV3c3JxS2owN2dOck5USndlRHVuMXEzRkEtX04yNEx4QlNuQWhHV1BBMkNmek9XbGR1ZVRjOGo4eEkzNVJVZ0JTbjdDM0hJOEgtWlFtczNYWXdaRU5aQ3g5NDZzclJpekt4YjlJR2dfOFJVZXBxN0lBeVRjZmhCUFBUM3lpYjl1ekZEZkh3WWJ4c2ZzV3pzRC1rVTJZSGd4eDcwdU9TeFhKRjFwSl94WlJ4T0VuMlcxSFNhQ09rU0ZrZTB3QmtyZ3k2NUF4b2l2UmhfRlBTb0U?oc=5",
+      "發生時間": "2026-12-08",
+      "發生地點": "台中市西屯區",
+      "緯度": 24.1813282,
+      "經度": 120.6534628
+    },
+    {
+      "新聞標題": "酒駕撞車又被警破窗逮 酒測值1.21遭移送 - 鏡新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nTDFCTkxTVlRYdHVGM1J6cUgwWTNQRWJjSzI1SEVNSHVPRVhZZUR3d2NHeE1ESXpZTS15bHFMQ3pOUlk2U3NZdkhoQ1dtZFI5bW1OQ2dWWGE?oc=5",
+      "發生時間": "2026-12-21",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    },
+    {
+      "新聞標題": "酒駕死亡車禍！ 花蓮富里機車撞山壁騎士死亡乘客受傷 - ENN台灣電報",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5DU2NranJHWlZIbUNnWThDQmNkR1ZablVMeGFld3hyRlZndzVTMGxRblQwN3dpNlM3eVE?oc=5",
+      "發生時間": "2026-12-18",
+      "發生地點": "花蓮市",
+      "緯度": 23.982074,
+      "經度": 121.60681
+    },
+    {
+      "新聞標題": "台灣台中市西屯區發生一起酒駕奪命車禍 - hkcna.hk",
+      "新聞網址": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50c19BbmttQXVvanlveTI2MWtxd1ZfbDltb0taeGE2dHFGSkh4Z2FiemJIX3pxdExvbkRLM2dXVDZraU01Z3F5ZHJlR0xGam9ybF9XOEdlaWdTbXNhZXVSX3pRbHhFdEp5WWtNLWFfcw?oc=5",
+      "發生時間": "2026-12-05",
+      "發生地點": "台中市西屯區",
+      "緯度": 24.1813282,
+      "經度": 120.6534628
+    },
+    {
+      "新聞標題": "6年前才酒駕肇事！高雄男喝茫開車撞死女騎士 橋頭地院重判8年 - 中時新聞網",
+      "新聞網址": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sT2FyZE1haEFHY082QmUxNU5TNWtuNnI3RDlxR0ZCZmFEZVo3aUJCbXR6YmplekNmZTNzZkhCS1R4WVg4bzd4NGYxUGxoRnhpYUQtOUZPS2c5YU9qcGNGRHdOUldMd0l3MG1melF3?oc=5",
+      "發生時間": "2026-12-18",
+      "發生地點": "台中市西屯區",
+      "緯度": 24.1813282,
+      "經度": 120.6534628
+    },
+    {
+      "新聞標題": "卡城車禍2死 男子遭指控酒駕/毒駕致死 - 大紀元",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GX1Z0aGphcE8zRjRsVDh5WnI4T1FWckk2NGxfdXB0UmpqcWJMSVJLM1N6Y2ZJNURhaWtCRTN0Rm5wRHZoRm5WZURlb0JhQnB6RGRSd1VnZldrZGp3Ukt2OGRB0gFnQVVfeXFMT0Z1YXJ3STlDREt5WHVfaFVUVUptRDI0bzhiRnBvMGlJNkhkT19pSXJUTU1raGpOeTU2cTR3SGl6QjlMaDFqRnVVcXlka1dsTlc2a2lmZjlpdXFvWjJ3ZnBIbGd1UEFwYw?oc=5",
+      "發生時間": "2026-12-14",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    },
+    {
+      "新聞標題": "馬籍僑生無照酒駕撞 男重傷昏迷 女兒淚批：關到死！ - 東森新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UHdOaF9UY0xWT3FrVG44WTNTWjJxZVA4SWtlejJrSjJYcHNvMXQ0ZVJpY1hWbHJ3UmdCX3dHMmhiVGcwU1RwRzdJOTNLY0tSLTIyTTNn?oc=5",
+      "發生時間": "2026-12-16",
+      "發生地點": "彰化市",
+      "緯度": 24.0807667,
+      "經度": 120.5423
+    },
+    {
+      "新聞標題": "影／父騎代步車遭酒駕撞昏迷 家屬控外籍網紅無照無保險：至今沒道歉聯繫 - UDN",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YT0pDS1UyX0FqTXVRaTJnMThybHIwZlB2VWxkajRBNEZpWldtdEladUNWRi1IRVlhS0lnN1B1ZFZ5LS05LU9LaEFaVEY4VUJj0gFWQVVfeXFMUFFGR1F5TlI4UlZ4Y3FZcUNvdEQ0VFhVNkExVkVkaUh4UThSRVc0dFpleGNQczdod3JUc2IycTItZGJZZW9uOVVBUDNLX3RBSDFQdlFEeGc?oc=5",
+      "發生時間": "2026-12-15",
+      "發生地點": "新北市板橋區",
+      "緯度": 25.026234,
+      "經度": 121.4799956
+    },
+    {
+      "新聞標題": "英資深音樂人「愛子酒駕亡」！逆向狂飆躲警察 對撞貨車噴飛慘死 - TVBS新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xM2Z2SWlFVGhfbzFwMWJrRlV4Y1IzV1M0WjY2c3lsVW5qc1JRQ0RENXdHbmFxVDBPQ3ZaWi1GbUZuQXRXTFhXdWs0T3p1a2s?oc=5",
+      "發生時間": "2026-12-17",
+      "發生地點": "台中市西屯區",
+      "緯度": 24.1813282,
+      "經度": 120.6534628
+    },
+    {
+      "新聞標題": "楊蘭蘭雪梨車禍審訊 承認酒駕嚴重傷人 - 經濟日報",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KQlRpaE5iVjZXTnlaY0hRYTQ4Ukl3NlJISjhhcEF4d1pmNTZxRlFUbW5lajV4TGVETEc5M3pwQlJxT01UOWhVMHhiNEpyV09FN1pjcHE5NWowQdIBX0FVX3lxTE5pMmFoSEdWNjhDYldpT0sta2xBdEVGY1BrVElBUUJYMDJ4aG8tTDJnSy1POXVrUFloRUVwNFdhMGlnalhtRVZWV0NhWTJhLTNxeWZtUTA5ZnNyb2l1QmY4?oc=5",
+      "發生時間": "2026-12-02",
+      "發生地點": "高雄市三民區",
+      "緯度": 22.6476949,
+      "經度": 120.2996219
+    }
+  ],
+  "elderly": [
+    {
+      "新聞標題": "機車鑽進砂石車前！綠燈一動「整台輾過」 77歲騎士慘死鹿港 - TVBS新聞",
+      "新聞網址": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tTnpMQ0VHR25tMndlOXUxVGYyZmpTZHR3U3N4SlRkZDRxYWxqNDFEYTVNSGlRenplZXE1TEx5SWFSR2dveGdtczd3aDgyZm8?oc=5",
+      "發生時間": "2026-12-02",
+      "發生地點": "新北市板橋區",
+      "緯度": 25.026234,
+      "經度": 121.4799956
+    }
+  ]
 }
